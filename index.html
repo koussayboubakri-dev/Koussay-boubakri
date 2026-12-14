@@ -3,58 +3,43 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Koussay Boubakri — Student Coder & STEM Tutor</title>
+  <title>Koussay Boubakri — Student Coder &amp; STEM Tutor</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <style>
-    :root {
-      --bg-page: #f4f4f5;
-      --bg-card: #ffffff;
-      --bg-topbar: #f7f7f8;
-      --border-subtle: #e4e4e7;
-      --text-primary: #111827;
-      --text-secondary: #52525b;
-      --text-muted: #71717a;
-      --pill-bg: #dcfce7;
-      --pill-text: #15803d;
-      --pill-dot: #22c55e;
-      --btn-dark: #18181b;
-      --btn-dark-hover: #27272a;
-    }
-
     * {
       box-sizing: border-box;
       margin: 0;
       padding: 0;
     }
 
-    body {
+    html, body {
+      background-color: #f4f4f5;
+      color: #111827;
       font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
-      background-color: var(--bg-page);
-      color: var(--text-primary);
       min-height: 100vh;
-      padding: 28px 20px;
-      display: flex;
-      justify-content: center;
-      align-items: flex-start;
       -webkit-font-smoothing: antialiased;
+    }
+
+    body {
+      padding: 28px 20px;
     }
 
     .card {
       width: 100%;
       max-width: 1040px;
-      background: var(--bg-card);
-      border: 1px solid var(--border-subtle);
+      margin: 0 auto;
+      background-color: #ffffff;
+      border: 1px solid #e4e4e7;
       border-radius: 20px;
       overflow: hidden;
       box-shadow: 0 10px 30px rgba(0, 0, 0, 0.03);
     }
 
-    /* Top Bar */
     .topbar {
-      background: var(--bg-topbar);
-      border-bottom: 1px solid var(--border-subtle);
+      background-color: #f7f7f8;
+      border-bottom: 1px solid #e4e4e7;
       padding: 18px 40px;
       display: flex;
       align-items: center;
@@ -72,12 +57,12 @@
     }
 
     .clock-time {
-      color: var(--text-primary);
+      color: #111827;
       font-variant-numeric: tabular-nums;
     }
 
     .clock-place {
-      color: var(--text-muted);
+      color: #71717a;
     }
 
     .nav-links {
@@ -88,10 +73,9 @@
 
     .nav-links a {
       text-decoration: none;
-      color: var(--text-primary);
+      color: #111827;
       font-size: 14px;
       font-weight: 500;
-      transition: opacity 0.15s ease;
     }
 
     .nav-links a:hover {
@@ -108,19 +92,13 @@
       width: 36px;
       height: 36px;
       border-radius: 10px;
-      background: #ffffff;
-      border: 1px solid var(--border-subtle);
+      background-color: #ffffff;
+      border: 1px solid #e4e4e7;
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      color: var(--text-primary);
+      color: #111827;
       text-decoration: none;
-      transition: background 0.15s ease, transform 0.15s ease;
-    }
-
-    .icon-btn:hover {
-      background: #f4f4f5;
-      transform: translateY(-1px);
     }
 
     .icon-btn svg {
@@ -128,14 +106,13 @@
       height: 16px;
     }
 
-    /* Main Hero Body */
     .hero-body {
       position: relative;
       padding: 40px 64px 56px;
+      background-color: #ffffff;
       overflow: hidden;
     }
 
-    /* Subtle grid lines on the right side */
     .hero-body::after {
       content: "";
       position: absolute;
@@ -144,8 +121,8 @@
       width: 45%;
       height: 100%;
       background-image:
-        linear-gradient(to right, rgba(0, 0, 0, 0.03) 1px, transparent 1px),
-        linear-gradient(to bottom, rgba(0, 0, 0, 0.03) 1px, transparent 1px);
+        linear-gradient(to right, rgba(0, 0, 0, 0.035) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(0, 0, 0, 0.035) 1px, transparent 1px);
       background-size: 72px 72px;
       mask-image: linear-gradient(to left, rgba(0, 0, 0, 0.9), transparent);
       -webkit-mask-image: linear-gradient(to left, rgba(0, 0, 0, 0.9), transparent);
@@ -167,8 +144,8 @@
       display: inline-flex;
       align-items: center;
       gap: 8px;
-      background: var(--pill-bg);
-      color: var(--pill-text);
+      background-color: #dcfce7;
+      color: #15803d;
       font-size: 13px;
       font-weight: 500;
       padding: 6px 14px;
@@ -179,10 +156,9 @@
       width: 7px;
       height: 7px;
       border-radius: 50%;
-      background: var(--pill-dot);
+      background-color: #22c55e;
     }
 
-    /* Profile Header */
     .profile-row {
       display: flex;
       align-items: center;
@@ -194,42 +170,35 @@
       width: 76px;
       height: 76px;
       border-radius: 50%;
-      background: #f4f4f5;
-      border: 1px solid var(--border-subtle);
+      background-color: #f4f4f5;
+      border: 1px solid #e4e4e7;
       display: flex;
       align-items: center;
       justify-content: center;
-      color: var(--text-secondary);
+      color: #52525b;
       overflow: hidden;
       flex-shrink: 0;
-    }
-
-    .avatar img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
     }
 
     .profile-info h2 {
       font-size: 20px;
       font-weight: 600;
-      color: var(--text-primary);
+      color: #111827;
       letter-spacing: -0.01em;
     }
 
     .profile-info p {
       font-size: 14.5px;
-      color: var(--text-muted);
+      color: #71717a;
       margin-top: 3px;
     }
 
-    /* Headline & Bio */
     .headline {
       font-size: clamp(2rem, 3.6vw, 2.75rem);
       font-weight: 600;
       line-height: 1.18;
       letter-spacing: -0.025em;
-      color: var(--text-primary);
+      color: #111827;
       max-width: 740px;
       margin-bottom: 20px;
     }
@@ -237,12 +206,11 @@
     .bio {
       font-size: 16px;
       line-height: 1.65;
-      color: var(--text-secondary);
+      color: #52525b;
       max-width: 660px;
       margin-bottom: 34px;
     }
 
-    /* CTA Buttons */
     .cta-group {
       display: flex;
       align-items: center;
@@ -252,46 +220,33 @@
     }
 
     .btn-primary {
-      background: var(--btn-dark);
+      background-color: #18181b;
       color: #ffffff;
-      border: 1px solid var(--btn-dark);
+      border: 1px solid #18181b;
       padding: 13px 24px;
       border-radius: 12px;
       font-size: 14.5px;
       font-weight: 500;
       text-decoration: none;
       box-shadow: 0 6px 16px rgba(24, 24, 27, 0.14);
-      transition: background 0.15s ease, transform 0.15s ease;
-    }
-
-    .btn-primary:hover {
-      background: var(--btn-dark-hover);
-      transform: translateY(-1px);
     }
 
     .btn-secondary {
-      background: #ffffff;
-      color: var(--text-primary);
-      border: 1px solid var(--border-subtle);
+      background-color: #ffffff;
+      color: #111827;
+      border: 1px solid #e4e4e7;
       padding: 13px 24px;
       border-radius: 12px;
       font-size: 14.5px;
       font-weight: 500;
       text-decoration: none;
       box-shadow: 0 2px 6px rgba(0, 0, 0, 0.03);
-      transition: background 0.15s ease, transform 0.15s ease;
     }
 
-    .btn-secondary:hover {
-      background: #fafafa;
-      transform: translateY(-1px);
-    }
-
-    /* Logos / Credentials Strip */
     .credentials-label {
       font-size: 13.5px;
       font-weight: 500;
-      color: var(--text-secondary);
+      color: #52525b;
       margin-bottom: 20px;
     }
 
@@ -300,7 +255,7 @@
       align-items: center;
       gap: 36px;
       flex-wrap: wrap;
-      color: var(--text-primary);
+      color: #111827;
     }
 
     .logo-badge {
@@ -308,9 +263,6 @@
       font-weight: 700;
       letter-spacing: -0.02em;
       opacity: 0.85;
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
     }
 
     @media (max-width: 768px) {
@@ -335,10 +287,9 @@
 </head>
 <body>
   <main class="card">
-    <!-- Top Navigation Bar -->
     <header class="topbar">
       <div class="clock-location">
-        <span class="clock-time" id="local-time">11:57:51 AM</span>
+        <span class="clock-time" id="local-time">12:17:00 PM</span>
         <span class="clock-place">Nabeul, Tunisia</span>
       </div>
 
@@ -363,7 +314,6 @@
       </div>
     </header>
 
-    <!-- Main Hero Section -->
     <section class="hero-body" id="home">
       <div class="hero-content">
         <div class="status-row">
@@ -375,7 +325,6 @@
 
         <div class="profile-row">
           <div class="avatar">
-            <!-- Replace SVG below with <img src="your-photo.jpg" alt="Koussay Boubakri"> -->
             <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
               <circle cx="12" cy="8" r="4"/>
               <path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/>
@@ -403,7 +352,6 @@
         <div class="credentials">
           <p class="credentials-label">Certified and competed with</p>
           <div class="logos-row">
-            <!-- Replace these placeholders with your actual competition / organization logos -->
             <span class="logo-badge">WRO</span>
             <span class="logo-badge">ROBOTEX</span>
             <span class="logo-badge">WORLDSKILLS</span>
